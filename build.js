@@ -1384,7 +1384,7 @@ const designBody = `
             <form class="lead-form hero-lead" id="design-gate-form">
               <input name="name" placeholder="Your name *" required maxlength="120" class="full" />
               <input name="email" type="email" placeholder="Email *" required maxlength="200" />
-              <input name="phone" type="tel" placeholder="Phone (optional)" maxlength="30" />
+              <input name="phone" type="tel" placeholder="Phone *" required minlength="10" maxlength="30" />
               <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" />
               <div class="human-check full">
                 <label><span class="hc-text">Quick human check: what is <span class="hc-q">…</span>?</span>
