@@ -320,6 +320,32 @@ const SERVICES = [
     materials: 'stone',
     photo: 'craft-setting.jpg',
   },
+  {
+    slug: 'commercial-tile',
+    name: 'Commercial Tile',
+    h1: 'Commercial Tile Installation',
+    metaTitle: 'Commercial Tile Installation | Vancouver WA & Portland OR | Buddy Tile',
+    metaDescription:
+      'Tile for restrooms, lobbies, commercial kitchens, and multi-unit properties. Written scope and price, licensed and insured in WA and OR.',
+    intro:
+      'Tile for the spaces that get used all day: restrooms, lobbies, entries, commercial kitchens, and the showers in multi-unit buildings. We prep the substrate, waterproof what gets wet, and plan the work around the people who use the space.',
+    bullets: [
+      'Restroom floors and walls',
+      'Lobbies, entries, and corridors',
+      'Commercial kitchen floors',
+      'Multi-unit showers and tub surrounds',
+      'Slip-resistant porcelain and large format tile',
+      'Repairs and regrouting for property managers',
+      'Certificate of insurance and W-9 on request',
+    ],
+    faqs: [
+      { q: 'How do you price commercial tile work?', a: 'We walk the site first, then send a written scope and price. Changes are approved in writing before the work is done.' },
+      { q: 'Can you work around our business hours?', a: 'Tell us when the space is in use and we plan the schedule around it before the job starts.' },
+      { q: 'Do you work with property managers?', a: 'Yes. We handle repairs and full replacements across multiple properties, with one point of contact and one invoice per job.' },
+    ],
+    materials: 'porcelain',
+    photo: 'real-floor-tile.jpg',
+  },
 ];
 
 const CITIES = [
